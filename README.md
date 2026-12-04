@@ -34,8 +34,6 @@ First of all, thanks for visiting my profile. Here, what you should know about m
 - Developer Communities
 - Tech Content & Mentorship
 
-📚 I regularly share DSA, LLD, and projects notes to help fellow developers — check out my pinned repositories below!
-
 ---
 
 <!-- GitHub Streak -->
